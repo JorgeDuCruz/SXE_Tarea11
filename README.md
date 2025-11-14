@@ -1,5 +1,7 @@
 # SXE_Tarea11
-
+## IDE (PyCharm)
+ ![DockerPlug.png](imgs/DockerPlug.png)
+En el IDE de PyCharm instalo el plugin de docker para crear los archivos de docker compos.e
 ## Odoo
 
 ### Crear base de datos
